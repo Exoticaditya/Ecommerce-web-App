@@ -3,6 +3,11 @@ package com.eshop.model;
 import jakarta.persistence.*;
 import lombok.*;
 
+/**
+ * Product Entity Model
+ * @author Aditya Malik
+ * @email adityamalik2206950100018@gmail.com
+ */
 @Entity
 @Data
 @NoArgsConstructor

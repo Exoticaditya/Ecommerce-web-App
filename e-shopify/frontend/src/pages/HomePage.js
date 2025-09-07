@@ -1,3 +1,9 @@
+/**
+ * Home Page Component for E-Commerce App
+ * @author Aditya Malik
+ * @email adityamalik2206950100018@gmail.com
+ */
+
 import React, { useEffect, useState } from 'react';
 import axios from 'axios';
 import { Link } from 'react-router-dom';
@@ -13,7 +19,8 @@ const HomePage = () => {
 
   return (
     <div className="container">
-      <h1 className="my-4">All Products</h1>
+      <h1 className="my-4 text-center">Welcome to Aditya's E-Commerce Store</h1>
+      <p className="text-center text-muted mb-4">Discover amazing products at great prices!</p>
       <div className="row">
         {products.map(product => (
           <div className="col-md-4" key={product.id}>
