@@ -8,6 +8,11 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 import java.util.Optional;
 
+/**
+ * Product Controller for E-Commerce Application
+ * @author Aditya Malik
+ * @email adityamalik2206950100018@gmail.com
+ */
 @RestController
 @RequestMapping("/api/products")
 public class ProductController {

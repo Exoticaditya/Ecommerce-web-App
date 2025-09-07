@@ -1,7 +1,7 @@
-# 🛒 E-Shopify: Full-Stack E-Commerce Web App
+# 🛒 Aditya's E-Commerce Web Application
 
 ## 📌 Overview
-**E-Shopify** is a modern, full-stack e-commerce web application built using **Java Spring Boot** for the backend and **React.js** for the frontend. It allows users to browse products, manage a shopping cart, place orders, and for admins to manage inventory and users.
+**Aditya's E-Commerce App** is a modern, full-stack e-commerce web application built using **Java Spring Boot** for the backend and **React.js** for the frontend. This project demonstrates my skills in full-stack development, allowing users to browse products, manage a shopping cart, place orders, and for admins to manage inventory and users.
 
 ---
 
@@ -35,7 +35,7 @@
 
 ## 🗂️ Project Structure
 ```
-e-shopify/
+aditya-ecommerce-app/
 ├── backend/
 │   ├── src/main/java/com/eshop/
 │   │   ├── controller/
@@ -112,4 +112,4 @@ GET    /api/users/me
 ---
 
 ## 👨‍💻 Author
-Developed by **Rehan Mohammed Qureshi** — [LinkedIn](http://linkedin.com/in/rehanq-tech)
+Developed by **Aditya Malik** — Email: adityamalik2206950100018@gmail.com

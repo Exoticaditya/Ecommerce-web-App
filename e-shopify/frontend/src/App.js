@@ -1,3 +1,9 @@
+/**
+ * E-Commerce Web Application - Frontend
+ * @author Aditya Malik
+ * @email adityamalik2206950100018@gmail.com
+ */
+
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import HomePage from './pages/HomePage';
